@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+
+# Data & Trained Artifacts (anchored to repo root so src/solar_forecast/data/ is tracked!)
+/data/
+/solar_data/
+/extracted_csv/
+/artifacts/
+*.h5
+*.keras
+*.joblib
+
+# Testing & Linters
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Notebooks & IDEs
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
